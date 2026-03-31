@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ezeanya Youth Villa</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo-container">
+                <img src="Ezeanya Logo.jpg" alt="Ezeanya Youth Villa Logo" class="logo-img">
+                <div class="association-name">
+                    Ezeanya<span class="highlight"> Youth Villa</span>
+                </div>
+            </a>
+
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">☰</button>
+
+            <div class="nav-right" id="navRight">
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="members.html">Our Database</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Get in Touch</h2>
+            <!-- Your existing contact content here -->
+            <p class="about-text" style="margin-bottom: 4rem;">
+                We'd love to hear from you! Whether you have questions, suggestions, want to join our activities,
+                or would like to partner with Ezeanya Youth Villa, feel free to reach out.
+            </p>
+
+            <div class="grid-3">
+                <div class="card" style="text-align: center;">
+                    <h3>WhatsApp / Phone</h3>
+                    <p style="font-size: 1.4rem; margin: 1.5rem 0; color: #006400;"><strong>+234 803 123
+                            4567</strong></p>
+                    <p style="margin-bottom: 1.5rem;">(President – Chukwuma Okeke)<br>Preferred for quick messages
+                        and group coordination </p><a
+                        href="https://wa.me/2348031234567?text=Hello%20Ezeanya%20Youth%20Villa%20team"
+                        target="_blank" rel="noopener noreferrer"
+                        style="display: inline-block; background: #25D366; color: white; padding: 0.9rem 1.8rem; border-radius: 50px; text-decoration: none; font-weight: 600;">Message
+                        on WhatsApp → </a>
+                        <section>
+                            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Ezeanya Youth Villa • Umuezeanya Quarter • Umuoba, Anambra East LGA</p>
+    </footer>
+
+    <!-- JavaScript for Hamburger -->
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navRight = document.getElementById('navRight');
+
+        hamburger.addEventListener('click', () => {
+            navRight.classList.toggle('active');
+
+            // Optional: change icon to × when open
+            if (navRight.classList.contains('active')) {
+                hamburger.textContent = '✕';
+            } else {
+                hamburger.textContent = '☰';
+            }
+        });
+
+        // Optional: close menu when clicking a link
+        document.querySelectorAll('.nav-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                navRight.classList.remove('active');
+                hamburger.textContent = '☰';
+            });
+        });
+    </script>
+</body>
+
+</html>
